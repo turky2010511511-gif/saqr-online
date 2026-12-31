@@ -1,0 +1,22 @@
+
+html,body{margin:0;height:100%;overflow:hidden;background:#1c1420;color:#ffe9c9;font-family:"Segoe UI",Tahoma,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block}
+.ui{position:fixed;text-shadow:0 1px 4px #000a;font-variant-numeric:tabular-nums}
+#hud{top:0;inset-inline:0;padding:calc(env(safe-area-inset-top,0px) + 10px) 16px 0;display:flex;justify-content:space-between;font-size:15px}
+#aim{left:50%;top:42%;width:26px;height:26px;margin:-13px;border:2px solid #ffd28acc;border-radius:50%}
+#stick{left:18px;bottom:0;margin-bottom:calc(env(safe-area-inset-bottom,0px) + 24px);width:130px;height:130px;border-radius:50%;border:2px solid #ffe9c966;background:#0003}
+#knob{position:absolute;left:40px;top:40px;width:50px;height:50px;border-radius:50%;background:#ffd28aaa}
+.btn{right:18px;width:76px;height:76px;border-radius:50%;border:2px solid #ffd28a;background:#0004;color:#ffe9c9;font-family:inherit;font-weight:600;font-size:15px;margin-bottom:env(safe-area-inset-bottom,0px)}
+#fire{bottom:30px}#boost{bottom:120px}
+#start{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#2a1520b0;text-align:center;padding:20px}
+#start h1{font-size:44px;margin:0 0 8px}
+#start button{margin-top:16px;padding:12px 40px;font-family:inherit;font-weight:600;font-size:19px;border:0;border-radius:8px;background:#ffb45c;color:#2a1520}
+
+#hud{display:none}#ov{position:fixed;left:0;top:env(safe-area-inset-top,0px);pointer-events:none}
+.b{position:fixed;width:58px;height:48px;border-radius:12px;border:1px solid #ffd28a;background:#0005;color:#ffe9c9;font:600 12px Tahoma;margin-bottom:env(safe-area-inset-bottom,0px)}
+#menu{position:fixed;inset:0;display:none;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:#1c1420e6;z-index:5}
+#menu button{width:240px;padding:12px;border-radius:8px;border:1px solid #ffd28a;background:#0004;color:#ffe9c9;font:600 16px Tahoma}
+*{-webkit-touch-callout:none}
+:root{--w:58px;--h:52px}@media(max-height:500px){:root{--w:52px;--h:40px}}
+#fire,#boost,.b{width:var(--w);height:var(--h);border-radius:12px;font:600 12px Tahoma;margin-bottom:env(safe-area-inset-bottom,0px)}
+#start{z-index:4;overflow:auto;justify-content:safe center}#start button{width:min(300px,90%);margin-top:10px}#start small{display:block;font-weight:400}
