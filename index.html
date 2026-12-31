@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>صقر الغروب</title>
+<meta name="claude:search" content="لعبة طيران حربي ثلاثية الأبعاد وقت الغروب. تقود طائرة مقاتلة فوق تضاريس مولّدة إجرائيًا وتسقط طائرات مسيّرة معادية. A 3D jet fighter combat flight game.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+<div class="ui" id="hud"><span id="sc">الإصابات 0</span><span id="sp"></span><span id="al"></span></div>
+<div class="ui" id="aim"></div>
+<div class="ui" id="stick"><div id="knob"></div></div>
+<button class="ui btn" id="fire">إطلاق</button>
+<button class="ui btn" id="boost">دفع</button>
+<div class="ui" id="start"><h1>صقر الغروب</h1>
+<p>أسقط المسيّرات الحمراء ولا تصطدم بالأرض.<br>الهاتف: العصا للتوجيه والأزرار للإطلاق والدفع.<br>الكمبيوتر: الأسهم أو WASD، مسافة للإطلاق، Shift للدفع.</p>
+<button id="go">ابدأ الطيران</button></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/objects/Reflector.js"></script>
+<script src="js/game.js"></script>
+<canvas id="ov"></canvas><div id="menu"></div>
+<script src="js/combat.js"></script>
+<script src="js/models.js"></script>
+<script src="js/config.js"></script>
+<script src="js/online.js"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
+</body>
+</html>
