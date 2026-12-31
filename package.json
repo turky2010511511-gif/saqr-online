@@ -1,0 +1,1 @@
+{"name":"saqr-server","private":true,"scripts":{"start":"node server.js","test":"node test.js"},"engines":{"node":">=20"},"dependencies":{"ws":"8.21.3"}}
